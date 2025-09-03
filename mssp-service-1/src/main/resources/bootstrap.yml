@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: mssp-service-1
+
+  cloud:
+    nacos:
+      config:
+        server-addr: 43.139.64.176:8848
+        file-extension: yml
+      discovery:
+        server-addr: 43.139.64.176:8848
